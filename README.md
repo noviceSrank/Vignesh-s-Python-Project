@@ -109,3 +109,56 @@ This project demonstrates basic Python programming concepts, including variables
 
 ## Project Goal
 The goal of this project is to practice Python fundamentals by building a simple interactive game where the player competes against the computer.
+
+# ClearClause
+
+A privacy-focused agreement reader that helps users understand terms and conditions before accepting them. Its only a prototype. Can make mistakes.
+
+## Features
+
+- **Analyze** – Detects fees, renewals, cancellation rules, refunds, privacy conditions and legal terms.
+- **Compare** – Highlights added, removed and modified clauses between two agreements.
+- **Before You Agree** – Generates an interactive checklist of questions to consider.
+- **Source Evidence** – Shows original quotations and their locations.
+- **OCR** – Reads scanned documents and images locally.
+- **Private History** – Optional browser-based saving with deletion controls.
+- **Offline Processing** – No API keys, accounts or external AI services required.
+
+## Supported Files
+
+- PDF
+- DOCX
+- ODT
+- RTF
+- TXT
+- HTML
+- Images (PNG, JPG, JPEG and more)
+
+## How to Run
+
+1. Download the ClearClause HTML file.
+2. Open it in a modern web browser.
+3. Choose Analyze, Compare or Before You Agree.
+4. Upload a document or paste agreement text.
+
+## Technology
+
+- HTML, CSS and JavaScript
+- Rule-based text analysis
+- Local OCR
+- Clause matching and version comparison
+- Browser-based document processing
+
+## Privacy
+
+Documents are processed on the user's device. Saving history is optional.
+
+## Disclaimer
+
+ClearClause is an educational prototype. It may miss or misinterpret clauses and does not provide legal advice. Always verify important findings against the original agreement.
+
+## Project
+
+Developed for the SI Competition.
+
+**Read the terms. See the changes. Decide with context.**
